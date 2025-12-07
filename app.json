@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "SafeNode 5",
+    "slug": "swarmnode",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#003366"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.swarmnode.app",
+      "config": {
+        "googleMapsApiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SWARMNODE needs your location to show you on the crisis map and send relevant alerts.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "SWARMNODE needs your location to keep you safe during emergencies.",
+        "NSBluetoothAlwaysUsageDescription": "SWARMNODE uses Bluetooth for offline mesh networking during emergencies.",
+        "NSBluetoothPeripheralUsageDescription": "SWARMNODE uses Bluetooth to communicate with nearby devices when offline."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#003366"
+      },
+      "package": "com.swarmnode.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_ADVERTISE",
+        "NEARBY_WIFI_DEVICES",
+        "ACCESS_WIFI_STATE",
+        "CHANGE_WIFI_STATE",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "WAKE_LOCK"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#FF0000"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow SWARMNODE to use your location for emergency services."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "77069cee-3713-49cf-812c-fcbdfb2ff76a"
+      }
+    },
+    "owner": "etdeveloper"
+  }
+}
